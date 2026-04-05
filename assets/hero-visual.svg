@@ -1,0 +1,29 @@
+﻿<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="32" fill="url(#paint0_linear)" />
+  <rect x="72" y="82" width="816" height="556" rx="28" fill="#F4F8FB" fill-opacity="0.08" stroke="#DDF1ED" stroke-opacity="0.15" />
+  <rect x="128" y="142" width="248" height="378" rx="22" fill="#DDE8F0" fill-opacity="0.12" />
+  <rect x="410" y="178" width="418" height="112" rx="22" fill="#F5FAFC" fill-opacity="0.12" />
+  <rect x="410" y="326" width="418" height="194" rx="22" fill="#DDE8F0" fill-opacity="0.09" />
+  <rect x="162" y="190" width="180" height="44" rx="12" fill="#F2F8FB" fill-opacity="0.16" />
+  <rect x="162" y="262" width="180" height="192" rx="18" fill="#F2F8FB" fill-opacity="0.11" />
+  <circle cx="247" cy="358" r="58" fill="#0F7A72" fill-opacity="0.8" />
+  <circle cx="247" cy="358" r="30" fill="#0B5C56" />
+  <path d="M247 318V290" stroke="#F5FCFA" stroke-width="10" stroke-linecap="round" />
+  <path d="M275 358H303" stroke="#F5FCFA" stroke-width="10" stroke-linecap="round" />
+  <path d="M247 398V426" stroke="#F5FCFA" stroke-width="10" stroke-linecap="round" />
+  <path d="M191 358H219" stroke="#F5FCFA" stroke-width="10" stroke-linecap="round" />
+  <rect x="446" y="210" width="164" height="18" rx="9" fill="#F7FCFE" fill-opacity="0.56" />
+  <rect x="446" y="242" width="106" height="14" rx="7" fill="#DDE8F0" fill-opacity="0.45" />
+  <rect x="652" y="204" width="136" height="60" rx="18" fill="#0F7A72" fill-opacity="0.75" />
+  <path d="M449 372C449 361.507 457.507 353 468 353H770C780.493 353 789 361.507 789 372V474C789 484.493 780.493 493 770 493H468C457.507 493 449 484.493 449 474V372Z" fill="#F7FCFE" fill-opacity="0.1" />
+  <path d="M488 398H749" stroke="#D9EEF0" stroke-opacity="0.5" stroke-width="10" stroke-linecap="round" />
+  <path d="M488 438H658" stroke="#D9EEF0" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round" />
+  <path d="M700 428L758 396V470L700 438V428Z" fill="#0F7A72" fill-opacity="0.82" />
+  <rect x="128" y="560" width="700" height="20" rx="10" fill="#E5EFF5" fill-opacity="0.16" />
+  <defs>
+    <linearGradient id="paint0_linear" x1="88" y1="54" x2="820" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17354C" />
+      <stop offset="1" stop-color="#0F7A72" />
+    </linearGradient>
+  </defs>
+</svg>
